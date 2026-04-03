@@ -54,7 +54,7 @@ In Unity: `Window > Package Manager > + > Add package from git URL...`
 
 > [!TIP]
 > ```text
-> https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main
+> https://github.com/youdonotexist/unity-mcp.git?path=MCPForUnity#feat/coda-configurator
 > ```
 
 **Want the latest beta?** Use the beta branch:
